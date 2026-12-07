@@ -1,0 +1,16 @@
+{
+  "name": "crypto-peek",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to peek crypto prices, momentum, and RSI signals from CoinGecko.",
+  "type": "module",
+  "bin": {
+    "crypto-peek": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
