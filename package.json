@@ -3,6 +3,24 @@
   "version": "0.1.0",
   "description": "Zero-dependency CLI to peek crypto prices, momentum, and RSI signals from CoinGecko.",
   "type": "module",
+  "keywords": [
+    "crypto",
+    "cli",
+    "prices",
+    "coingecko",
+    "rsi",
+    "momentum",
+    "bitcoin"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nornzach/crypto-peek.git"
+  },
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "README.md"
+  ],
   "bin": {
     "crypto-peek": "./cli.mjs"
   },
